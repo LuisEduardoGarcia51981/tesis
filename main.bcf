@@ -2376,13 +2376,14 @@
     <bcf:citekey order="1" intorder="1">channamallu2023review</bcf:citekey>
     <bcf:citekey order="2" intorder="1">dnrpa2026parque</bcf:citekey>
     <bcf:citekey order="3" intorder="1">lmneuquen2026patentamientos</bcf:citekey>
-    <bcf:citekey order="4" intorder="1">caragliu2011smart</bcf:citekey>
-    <bcf:citekey order="5" intorder="1">albino2015smart</bcf:citekey>
-    <bcf:citekey order="6" intorder="1">diaz2020survey</bcf:citekey>
-    <bcf:citekey order="6" intorder="2">cabri2026reservation</bcf:citekey>
-    <bcf:citekey order="6" intorder="3">ala2025real</bcf:citekey>
-    <bcf:citekey order="7" intorder="1">channamallu2025smartparking</bcf:citekey>
-    <bcf:citekey order="8" intorder="1">terven2023comprehensive</bcf:citekey>
+    <bcf:citekey order="4" intorder="1">neuquen_semaforos_ia</bcf:citekey>
+    <bcf:citekey order="5" intorder="1">lmneuquen_semaforos_inteligentes</bcf:citekey>
+    <bcf:citekey order="6" intorder="1">caragliu2011smart</bcf:citekey>
+    <bcf:citekey order="7" intorder="1">albino2015smart</bcf:citekey>
+    <bcf:citekey order="8" intorder="1">diaz2020survey</bcf:citekey>
+    <bcf:citekey order="8" intorder="2">cabri2026reservation</bcf:citekey>
+    <bcf:citekey order="8" intorder="3">ala2025real</bcf:citekey>
+    <bcf:citekey order="9" intorder="1">channamallu2025smartparking</bcf:citekey>
   </bcf:section>
   <!-- SORTING TEMPLATES -->
   <bcf:sortingtemplate name="nty">

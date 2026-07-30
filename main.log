@@ -1,9 +1,9 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.7.1)  1 JUL 2026 09:11
+This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.7.1)  29 JUL 2026 23:14
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
-**c:/xampp/htdocs/doctesis/main.tex
-(c:/xampp/htdocs/doctesis/main.tex
+**c:/xampp/htdocs/tesis/main.tex
+(c:/xampp/htdocs/tesis/main.tex
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
 (C:\Program Files\MiKTeX\tex/latex/base\article.cls
@@ -1008,178 +1008,142 @@ No file main.bbl.
 Package biblatex Info: Reference section=0 on input line 38.
 Package biblatex Info: Reference segment=0 on input line 38.
 Package hyperref Info: bookmark level for unknown todo defaults to 0 on input l
-ine 51.
+ine 58.
 
-Overfull \hbox (8.87123pt too wide) in paragraph at lines 51--51
-\TU/lmr/m/n/12 Check: 
- []
-
-
-Overfull \hbox (8.87123pt too wide) in paragraph at lines 51--51
-\TU/lmr/m/n/12 Check: 
- []
-
-
-Overfull \hbox (11.21123pt too wide) in paragraph at lines 56--56
+Overfull \hbox (11.21123pt too wide) in paragraph at lines 58--58
 [][][]\TU/lmr/m/n/12 ¿Tildes 
  []
 
 
-Overfull \hbox (1.83922pt too wide) in paragraph at lines 56--56
+Overfull \hbox (1.83922pt too wide) in paragraph at lines 58--58
 \TU/lmr/m/n/12 DNI? 
  []
 
 
-Overfull \hbox (8.87123pt too wide) in paragraph at lines 56--56
+Overfull \hbox (8.87123pt too wide) in paragraph at lines 58--58
 \TU/lmr/m/n/12 Check: 
  []
 
 
-Overfull \hbox (1.03522pt too wide) in paragraph at lines 56--56
+Overfull \hbox (1.03522pt too wide) in paragraph at lines 58--58
 \TU/lmr/m/n/12 acen- 
  []
 
 
-Overfull \hbox (11.21123pt too wide) in paragraph at lines 56--56
+Overfull \hbox (11.21123pt too wide) in paragraph at lines 58--58
 [][][]\TU/lmr/m/n/12 ¿Tildes 
  []
 
 
-Overfull \hbox (1.83922pt too wide) in paragraph at lines 56--56
+Overfull \hbox (1.83922pt too wide) in paragraph at lines 58--58
 \TU/lmr/m/n/12 DNI? 
  []
 
 
-Overfull \hbox (8.87123pt too wide) in paragraph at lines 56--56
+Overfull \hbox (8.87123pt too wide) in paragraph at lines 58--58
 \TU/lmr/m/n/12 Check: 
  []
 
 
-Overfull \hbox (1.03522pt too wide) in paragraph at lines 56--56
+Overfull \hbox (1.03522pt too wide) in paragraph at lines 58--58
 \TU/lmr/m/n/12 acen- 
  []
 
 
-LaTeX Warning: Marginpar on page 1 moved.
+LaTeX Warning: Citation 'channamallu2023review' on page 1 undefined on input li
+ne 86.
+
+
+LaTeX Warning: Citation 'dnrpa2026parque' on page 1 undefined on input line 89.
+
+
+
+LaTeX Warning: Citation 'lmneuquen2026patentamientos' on page 1 undefined on in
+put line 89.
 
 [1
 
 ]
-Overfull \hbox (12.13522pt too wide) in paragraph at lines 105--105
-\TU/lmr/m/n/12 compu- 
- []
+
+LaTeX Warning: Citation 'neuquen_semaforos_ia' on page 2 undefined on input lin
+e 94.
 
 
-Overfull \hbox (3.00322pt too wide) in paragraph at lines 105--105
-\TU/lmr/m/n/12 tacio- 
- []
+LaTeX Warning: Citation 'lmneuquen_semaforos_inteligentes' on page 2 undefined 
+on input line 94.
 
 
-Overfull \hbox (12.13522pt too wide) in paragraph at lines 105--105
-\TU/lmr/m/n/12 compu- 
- []
+LaTeX Warning: Citation 'caragliu2011smart' on page 2 undefined on input line 9
+8.
 
 
-Overfull \hbox (3.00322pt too wide) in paragraph at lines 105--105
-\TU/lmr/m/n/12 tacio- 
- []
+LaTeX Warning: Citation 'albino2015smart' on page 2 undefined on input line 98.
 
 
-LaTeX Warning: Citation 'channamallu2023review' on page 2 undefined on input li
-ne 119.
+
+LaTeX Warning: Citation 'diaz2020survey' on page 2 undefined on input line 100.
 
 
-LaTeX Warning: Citation 'dnrpa2026parque' on page 2 undefined on input line 122
-.
+
+LaTeX Warning: Citation 'cabri2026reservation' on page 2 undefined on input lin
+e 100.
 
 
-LaTeX Warning: Citation 'lmneuquen2026patentamientos' on page 2 undefined on in
-put line 122.
+LaTeX Warning: Citation 'ala2025real' on page 2 undefined on input line 100.
 
 
-Overfull \hbox (3.25113pt too wide) in paragraph at lines 125--126
-[]\TU/lmr/m/n/12 https://www.neuquencapital.gov.ar/prensa/gaido-moderniza-el-tr
-ansito-de-neuquen-con-la-
- []
-
-
-Overfull \hbox (55.96713pt too wide) in paragraph at lines 127--128
-[]\TU/lmr/m/n/12 https://www.lmneuquen.com/neuquen/neuquen-ya-dio-el-primer-pas
-o-instalar-semaforos-inteligentes-
- []
-
-
-LaTeX Warning: Citation 'caragliu2011smart' on page 2 undefined on input line 1
-33.
-
-
-LaTeX Warning: Citation 'albino2015smart' on page 2 undefined on input line 133
-.
+LaTeX Warning: Citation 'channamallu2025smartparking' on page 2 undefined on in
+put line 107.
 
 [2]
-
-LaTeX Warning: Citation 'diaz2020survey' on page 3 undefined on input line 135.
-
-
-
-LaTeX Warning: Citation 'cabri2026reservation' on page 3 undefined on input lin
-e 135.
-
-
-LaTeX Warning: Citation 'ala2025real' on page 3 undefined on input line 135.
-
-
-LaTeX Warning: Citation 'channamallu2025smartparking' on page 3 undefined on in
-put line 139.
-
-
-LaTeX Warning: Citation 'terven2023comprehensive' on page 3 undefined on input 
-line 156.
-
-
-Overfull \hbox (14.25923pt too wide) in paragraph at lines 156--156
-[][][]\TU/lmr/m/n/12 ¿YOLO 
+Overfull \hbox (12.13522pt too wide) in paragraph at lines 146--146
+\TU/lmr/m/n/12 compu- 
  []
 
 
-Overfull \hbox (14.25923pt too wide) in paragraph at lines 156--156
-[][][]\TU/lmr/m/n/12 ¿YOLO 
+Overfull \hbox (3.00322pt too wide) in paragraph at lines 146--146
+\TU/lmr/m/n/12 tacio- 
  []
 
-[3]
-LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <12> on input line 193.
-LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <8> on input line 193.
-LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <6> on input line 193.
-LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <7> on input line 193.
-LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <5> on input line 193.
- [4]
-Overfull \hbox (25.20323pt too wide) in paragraph at lines 209--209
+
+Overfull \hbox (12.13522pt too wide) in paragraph at lines 146--146
+\TU/lmr/m/n/12 compu- 
+ []
+
+
+Overfull \hbox (3.00322pt too wide) in paragraph at lines 146--146
+\TU/lmr/m/n/12 tacio- 
+ []
+
+[3] [4]
+Overfull \hbox (25.20323pt too wide) in paragraph at lines 236--236
 [][][]\TU/lmr/m/n/12 completar 
  []
 
 
-Overfull \hbox (1.03522pt too wide) in paragraph at lines 209--209
+Overfull \hbox (1.03522pt too wide) in paragraph at lines 236--236
 \TU/lmr/m/n/12 tiem- 
  []
 
 
-Overfull \hbox (25.20323pt too wide) in paragraph at lines 209--209
+Overfull \hbox (25.20323pt too wide) in paragraph at lines 236--236
 [][][]\TU/lmr/m/n/12 completar 
  []
 
 
-Overfull \hbox (1.03522pt too wide) in paragraph at lines 209--209
+Overfull \hbox (1.03522pt too wide) in paragraph at lines 236--236
 \TU/lmr/m/n/12 tiem- 
  []
 
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <12> on input line 247.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <8> on input line 247.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <6> on input line 247.
 [5]
 
-LaTeX Warning: Empty bibliography on input line 249.
+LaTeX Warning: Empty bibliography on input line 274.
 
 [6] (main.aux)
  ***********
@@ -1191,7 +1155,7 @@ L3 programming layer <2025-12-24>
 LaTeX Warning: There were undefined references.
 
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: E3274337B3D64E68178B1856D35B89A5;2341.
+(rerunfilecheck)             Checksum: D3EE4A14087CFB1025D119CF017DFAAE;2341.
 
 Package biblatex Warning: Please (re)run Biber on the file:
 (biblatex)                main
@@ -1202,12 +1166,12 @@ Package logreq Info: Writing requests to 'main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 32963 strings out of 402986
- 680894 string characters out of 5452851
- 1578546 words of memory out of 5000000
- 61289 multiletter control sequences out of 15000+600000
- 630913 words of font info for 62 fonts, out of 8000000 for 9000
+ 32935 strings out of 402986
+ 680203 string characters out of 5452851
+ 1570363 words of memory out of 5000000
+ 61267 multiletter control sequences out of 15000+600000
+ 630889 words of font info for 59 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 117i,15n,121p,975b,5082s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 117i,15n,121p,972b,5082s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
 Output written on main.pdf (6 pages).
